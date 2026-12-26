@@ -5,7 +5,6 @@ import tripsData from './data/trips';
 import RegionFilter from './component/RegionFilter';
 import TripList from './component/TripList';
 import SortButton from './component/SortButton';
-import './globals.css';
 
 export default function App(){
   //Store all trips information
@@ -35,8 +34,8 @@ export default function App(){
     );
   });
   return (
-    <div className="App">
-      <h1>Explore Holiday Packages</h1>
+    <div className="max-w-[1200px] mx-auto px-5 py-8">
+      <h1 className="text-4xl font-bold text-center mb-8">Explore Holiday Packages</h1>
       <RegionFilter selectedRegion={selectedRegion} onRegionChange={setSelectedRegion} />
       <SortButton onSort={handleSort} />
       <TripList trips={filteredTrips} />

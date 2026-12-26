@@ -7,7 +7,11 @@ type PageProps = {
     slug: string;
   }>;
 };
-
+export function generateStaticParams(){
+  return trips.map((trip) =>
+  ({slug:trip.slug})
+  );
+}
 export default async function TripDetail({ params }: PageProps) {
 
   // Get the slug from the URL

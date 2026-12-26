@@ -2,7 +2,8 @@ import type {RegionFilterProps} from "../types/trip";
 
 export default function RegionFilter({ selectedRegion, onRegionChange }:RegionFilterProps) {
   return (
-    <div className="flex items-center justify-center gap-[15px] mb-[25px]">
+    <div className="flex flex-col items-center justify-center gap-[15px] mb-[25px]">
+
       <h3 className="text-[#17324d] text-lg">Filter by Region</h3>
 
       <select
